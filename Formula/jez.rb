@@ -2,8 +2,8 @@
 class Jez < Formula
   desc "Compiler and tools of the jez programming language"
   homepage "https://jez-lang.github.io/jez/"
-  url "https://github.com/jez-lang/jez/releases/download/v0.7.0/jez-0.7.0.tar.gz"
-  sha256 "fbf1474535559f8e7356db10027e8493c6299741fa71427921678879df84aa5d"
+  url "https://github.com/jez-lang/jez/releases/download/v0.8.0/jez-0.8.0.tar.gz"
+  sha256 "8dd16ffa69f81b048b949097aa0d118b660e1e082170a228a56a82f8abc68acc"
   license "MPL-2.0"
 
   depends_on "openjdk"
